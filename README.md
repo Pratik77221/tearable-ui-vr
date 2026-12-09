@@ -6,7 +6,7 @@ Rip world-space UI panels apart with your hands, like paper, in VR and mixed rea
 
 **Full demo on Meta Quest (hand tracking):**
 
-https://github.com/user-attachments/assets/7f4f63a6-0e21-4c88-afea-36a3b1a11a57
+https://github.com/user-attachments/assets/5c08b7d1-248e-4878-bb40-860fe6d0f009
 
 Pinch a panel's edge with both hands and pull, twist or shear it. A crack opens between your hands, the
 panel splits into two pieces, and each piece rearranges the controls it was handed so they fit. Every
