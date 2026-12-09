@@ -4,7 +4,7 @@ Rip world-space UI panels apart with your hands, like paper, in VR and mixed rea
 
 ![Tearing a pause menu apart with both hands on Meta Quest](Documentation~/images/demo.gif)
 
-**Full demo on Meta Quest 3 (hand tracking):**
+**Full demo on Meta Quest (hand tracking):**
 
 https://github.com/user-attachments/assets/7f4f63a6-0e21-4c88-afea-36a3b1a11a57
 
