@@ -1,0 +1,27 @@
+{
+    "name": "TearableUI.Meta",
+    "rootNamespace": "TearableUI.Meta",
+    "references": [
+        "TearableUI",
+        "Oculus.Interaction",
+        "Oculus.VR",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TEARABLEUI_META"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "TEARABLEUI_META"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "com.tearableui.vr",
+  "version": "0.1.0",
+  "displayName": "Tearable UI VR",
+  "description": "Tear world-space UI panels apart with your hands in VR and MR. Each torn piece keeps working and its content rearranges to fit. Works with any world-space uGUI canvas; ships with a Meta Interaction SDK grab adapter, torn-paper shaders and a demo scene.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0",
+    "com.unity.render-pipelines.universal": "17.0.0",
+    "com.unity.shadergraph": "17.0.0"
+  },
+  "keywords": [
+    "xr",
+    "vr",
+    "mr",
+    "ui",
+    "ugui",
+    "quest",
+    "meta",
+    "interaction",
+    "tear",
+    "paper"
+  ],
+  "author": {
+    "name": "Tearable UI VR contributors"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/Pratik77221/tearable-ui-vr#readme",
+  "changelogUrl": "https://github.com/Pratik77221/tearable-ui-vr/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Pratik77221/tearable-ui-vr/blob/main/LICENSE.md"
+}

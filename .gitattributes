@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=lf
+*.md text eol=lf
+*.shader text eol=lf
+*.hlsl text eol=lf
+*.json text eol=lf
+*.png binary
+*.unity -text merge=unityyamlmerge
+*.asset -text merge=unityyamlmerge
+*.mat -text merge=unityyamlmerge
+*.meta -text

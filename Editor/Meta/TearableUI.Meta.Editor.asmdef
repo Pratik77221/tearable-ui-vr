@@ -1,0 +1,38 @@
+{
+    "name": "TearableUI.Meta.Editor",
+    "rootNamespace": "TearableUI.EditorTools.Meta",
+    "references": [
+        "TearableUI",
+        "TearableUI.Meta",
+        "TearableUI.Demo",
+        "TearableUI.Editor",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Oculus.Interaction",
+        "Oculus.Interaction.Editor",
+        "Oculus.Interaction.OVR.Editor",
+        "Oculus.VR",
+        "Oculus.VR.Editor",
+        "Meta.XR.BuildingBlocks",
+        "Meta.XR.BuildingBlocks.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TEARABLEUI_META"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "TEARABLEUI_META"
+        }
+    ],
+    "noEngineReferences": false
+}
